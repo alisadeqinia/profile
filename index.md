@@ -1,6 +1,4 @@
-# Profile
-
-## Ali Sadeghinia
+# Ali Sadeghinia
 
 AI Application Engineer | LLM Application Developer | Python Software Engineer
 
